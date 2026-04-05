@@ -4,7 +4,7 @@ PhishGuard is a real-time Chrome Extension that automatically mitigates phishing
 
 ## Demo Video
 
-[▶️ Click here to watch the Demo Video](https://www.youtube.com/watch?v=placeholder-video-link) *(Note: Replace this link with the URL of your uploaded demo!)*
+[▶️ Click here to watch the Demo Video]([https://www.youtube.com/watch?v=placeholder-video-link)](https://www.youtube.com/watch?v=gmYOv9zP36E) *(Note: Replace this link with the URL of your uploaded demo!)*
 
 ## Installation Instructions
 
