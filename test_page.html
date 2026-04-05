@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PhishGuard Test Suite</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; padding: 2rem; max-width: 600px; margin: auto; background: #f4f4f5; }
+        .test-card { background: white; padding: 1.5rem; border-radius: 8px; margin-bottom: 1rem; box-shadow: 0 2px 4px rgba(0,0,0,0.1); border-left: 4px solid #3b82f6;}
+        .test-card.danger { border-left-color: #ef4444; }
+        .btn { display: inline-block; padding: 10px 16px; background: #3b82f6; color: white; text-decoration: none; border-radius: 6px; margin-top: 10px; font-weight: 600; transition: background 0.2s;}
+        .btn:hover { background: #2563eb; }
+        .btn-danger { background: #ef4444; }
+        .btn-danger:hover { background: #dc2626; }
+    </style>
+</head>
+<body>
+    <h1>🛡️ PhishGuard Automated Test Suite</h1>
+    <p>I've built this local page so you don't have to keep pasting URLs! Just click the buttons below to fire off test downloads and watch the extension intercept them.</p>
+
+    <div class="test-card danger">
+        <h3>1. The "Dangerous File Type" Block</h3>
+        <p>This triggers a download for a Microsoft Batch (.bat) script file. It should be instantly canceled by the automatic <strong>Heuristics</strong> layer.</p>
+        <a href="https://raw.githubusercontent.com/npm/cli/v10.1.0/bin/npm.bat" class="btn btn-danger" download>Download .bat File</a>
+    </div>
+
+    <div class="test-card danger">
+        <h3>2. The "Cloud Threat API" Block</h3>
+        <p>This downloads a safe PDF, but utilizes our secret trigger in the URL to simulate the URLHaus database returning a "Malware Confirmed" response.</p>
+        <a href="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf?test-malware-trigger" class="btn btn-danger" download>Trigger URLhaus Block</a>
+    </div>
+
+    <div class="test-card">
+        <h3>3. The "Manual Flagging" Baseline</h3>
+        <p>This downloads a safe Microsoft Windows executable file. It will <strong>download normally</strong>, letting you test the red "Flag as Phishing" button in the extension popup.</p>
+        <a href="https://live.sysinternals.com/procexp.exe" class="btn" download>Download Safe .exe</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Phishing Download Flagger",
+  "version": "1.0",
+  "description": "Monitor recent downloads and manually flag phishing or invalid downloads to cancel, remove, and blacklist them.",
+  "permissions": [
+    "downloads",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Flag Phishing Downloads"
+  }
+}
